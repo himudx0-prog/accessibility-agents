@@ -115,6 +115,17 @@ because a plugin install has no `node_modules`. If you edit anything under
 `mcp-server/dist/stdio.mjs` with your change. The `bundle` gate in
 `npm run verify` fails if the committed bundle differs from a fresh build.
 
+### Benchmarks
+
+`bench/` holds performance benchmarks for the code that runs on every scan:
+the MCP server's web checks, the Office, PDF and Markdown scanners, the alt
+text round trip, report merging and rendering, and the edit gate's reading of
+shell commands. Run them with `npm run bench`. In CI,
+[CodSpeed](https://codspeed.io) runs them on every pull request
+(`.github/workflows/codspeed.yml`) and comments with what got faster or slower
+than `main`. Add a benchmark beside the others when you add a scanner or change
+one's hot path.
+
 ### Where things went
 
 Before 7.0 every agent existed in six per-client copies. They are gone, and
