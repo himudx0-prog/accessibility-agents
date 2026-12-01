@@ -45,7 +45,7 @@
     "bench": "vitest bench --run"
   },
   "devDependencies": {
-    "@axe-core/cli": "^4.14.0",
+    "@axe-core/cli": "^4.14.1",
     "@codspeed/vitest-plugin": "^6.1.1",
     "markdownlint-cli2": "^0.24.0",
     "skills-ref": "^0.1.5",
